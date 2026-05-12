@@ -1,0 +1,636 @@
+html {
+    background-color: #2D2E32;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: 'Literata', serif;
+}
+
+/* NAVIGATION */
+
+header {
+    font-size: 1em;
+    background-color: #3A3A3A;;
+    border-bottom: #F59E0B 3px solid;
+    padding-right: 1rem;
+    position: sticky;   
+    top: 0;             
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 100%;
+    align-items: center;
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.container {
+    align-items: center;
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+header img {
+    width: 3rem;
+    height: auto;
+}
+
+.header-container p {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    font-family: 'Mea Culpa', cursive;
+}
+
+.header-container a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1rem;
+    transition: color 0.3s ease;
+    font-size: 1.2em;
+}
+
+.header-container a:hover {
+    color: #F59E0B; 
+}
+
+/* SECTION */
+
+section {
+    scroll-margin-top: 40px; /* match your header height */
+}
+
+/* HOME */
+
+#home {
+    margin-bottom: 50px;
+}
+
+.home_container {
+    align-items: center;
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.home_container img {
+    width: 40rem;
+}
+
+#home h1, h2 {
+    text-align: center;
+}
+
+#home hr {
+    width: 30rem;
+    height: 5px;
+    background-color: white;
+    margin-block: -30px;
+}
+
+.text ul li{
+    margin-top: 1.75em;
+    margin: 0.5;
+    margin-bottom: 0.5em;
+}
+
+li::marker{
+    font-size: 25px;
+    color: #f59e0b;
+}
+
+#home h1 {font-size: clamp(2rem, 5vw, 4rem); color: #F59E0B; font-weight: normal;}
+#home h2 { font-size: clamp(1.30rem, 3.5vw, 2.30rem); color: white; font-weight: normal;}
+#home h3 { font-size: clamp(0.75rem, 2vw, 1.75rem); color: white; font-weight: normal;}
+
+#home ul li span{
+    color: #F59E0B;
+    font-size: clamp(1.30rem, 3vw, 2.30rem);
+}
+
+#home button {
+    background-color: #F59E0B;
+    color: white;
+    border: #645948 3px solid;
+    font-size: clamp(1rem, 2.5vw, 3rem);
+    border-radius: 10px;
+    font-family: 'Literata', serif;
+    font-weight: bolder;
+    transition: all 0.3s ease;
+    flex: 1;
+    width: 250px;
+    white-space: nowrap;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+#home button:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    border: #F59E0B 3px solid;
+    background: #3A3A3A; 
+    color: #F59E0B;
+}
+
+
+
+/* PROJECT */
+
+#overview {
+    margin-top: 50px;
+    margin-bottom: 90px;
+    text-align: center;
+    margin-inline: 100px;
+}
+
+#overview h1 {font-size: clamp(2rem, 5vw, 4rem); color: #F59E0B; font-weight: normal;}
+#overview h2 { font-size: clamp(1.30rem, 3.5vw, 2.30rem); color: white; font-weight: normal;}
+
+/* PROCESS */
+
+#process {
+    text-align: center;
+    margin-block: 50px;
+}
+
+#process h1 {font-size: clamp(2rem, 5vw, 4rem); color: #F59E0B; font-weight: normal;}
+#process h2 { font-size: clamp(1.30rem, 2.3vw, 3rem); color: white; font-weight: normal;}
+
+.process_container {
+    align-items: center;
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-inline: 50px;
+}
+
+.process_container img {
+    width: 25rem;
+}
+
+
+.process_container h2 {
+    flex: 1;              
+    max-width: 40ch;      
+}
+.process_container img {
+    flex: 0 0 30rem;     
+}
+
+
+/* CHALLENGES */
+
+#challenges {
+    margin-block: 50px;
+}
+
+.challenge_container {
+    align-items: center;
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-inline: 50px;
+}
+
+.challenge_pic {
+    border-radius: 50%;
+    width: 30rem;
+    height: 30rem;
+    object-fit: cover;
+    border: #645948 5px solid;
+}
+
+.challenge_text {
+    flex: 1;              
+    max-width: 1000ch; 
+    text-align: center;
+}
+
+#challenges h1 {font-size: clamp(2rem, 4vw, 5rem); color: #F59E0B; font-weight: normal;}
+#challenges h2 { font-size: clamp(1.30rem, 2.5vw, 3rem); color: white; font-weight: normal;}
+
+
+
+
+
+
+
+/* DIVISION */
+
+.division{
+    width: 100%;
+    background-color: #F59E0B;
+    color: white;
+    height: 50px;
+    font-size: 2rem;
+    font-weight: bold;
+    border-top: 5px solid #645948;
+    border-bottom: 5px solid #645948;
+}
+
+.division p{
+    margin: 0;
+    margin-left: 20px;
+    font-weight: normal;
+}
+
+
+/* FOOTER */
+
+
+footer {
+    background-color: black;
+    color: white;
+    border-top: #F59E0B solid 3px;
+}
+
+.footer_container {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer_container img {
+    width: 5rem;
+    margin: 0;
+}
+
+.footer_con {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.footer_container .footer_logo {
+    width: 30px;
+}
+
+.footer_container .text {
+    text-align: center;
+    font-size: 20px;
+}
+
+hr {
+    width: 25rem;
+    margin-block: -2px;
+}
+
+
+
+@media (max-width: 480px) {
+    body {
+        overflow-x: hidden;
+        overflow-y: auto;
+        width: 100%;
+    }
+
+
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        width: 100%;
+    }
+
+    .header-container {
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+        display: flex;
+    }
+
+    .container {
+        flex-direction: row;
+        gap: 0.5rem;
+        display: flex;
+    }
+
+    header img {
+        width: 2.5rem;
+    }
+
+    .header-container a {
+        font-size: 0.6rem;
+        margin: 0.5rem 0;
+    }
+
+    /* HOME */
+    #home {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .home_container {
+        flex-direction: column;
+        text-align: center;
+        display: flex;
+    }
+
+    .home_container img {
+        width: 50%;
+        max-width: 300px;
+    }
+
+    #home hr {
+        width: 100%;
+        height: 2px;
+    }
+
+    #home h1 {
+        margin-bottom: 2rem;
+    }
+
+    #home h2 {
+        margin-top: 2rem;
+    }
+
+    #home .text {
+        text-align: left;
+        line-height: 1;
+    }
+
+    #home button {
+        width: 30%;
+        font-size: 1rem;
+        display: block;
+        float: left;
+    }
+
+    /* OVERVIEW */
+    #overview {
+        margin-inline: 0.5rem;
+        text-align: center;
+    }
+
+    #overview h1 {
+        font-size: 3rem;
+    }
+
+    #overview h2 {
+        font-size: 1.2rem;
+        line-height: 1.4;
+    }
+
+    /* PROCESS */
+    .process_container {
+        flex-direction: column;
+        margin-inline: 1rem;
+    }
+
+    .process_container img {
+        /* width: 10rem; */
+        max-width: 20rem;
+    }
+
+    #process h1 {
+        font-size: 3rem;
+    }
+
+    .process_container h2 {
+        max-width: 100%;
+        font-size: 1.4rem;
+    }
+
+    /* CHALLENGES */
+    .challenge_container {
+        flex-direction: column;
+        margin-inline: 1rem;
+    }
+
+    .challenge_pic {
+        width: 20rem;
+        height: auto;
+        max-width: 20rem;
+    }
+
+    .challenge_text h1 {
+        font-size: 3rem;
+        line-height: 1.4;
+    }
+
+    .challenge_text h2 {
+        font-size: 1.4rem;
+        line-height: 1.4;
+    }
+
+
+    /* FOOTER */
+    
+    .footer_container {
+        flex-direction: row;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .footer_container img {
+        width: 3rem;
+    }
+
+    .footer_container .text {
+        font-size: 0.6rem;
+    }
+
+    hr {
+        width: 100%;
+        margin-block: -2px;
+    }
+}
+
+
+
+
+
+
+
+
+/* IPAD */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    body {
+        overflow-x: visible;
+        overflow-y: visible;
+        width: 100%;
+    }
+
+    /* HEADER */
+
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .header-container {
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        gap: 10px;
+    }
+
+    .header-container .container nav a {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        flex-direction: row;
+        gap: 0.5rem;
+    }
+
+    header img {
+        width: 2.5rem;
+    }
+
+    .header-container a {
+        font-size: 1rem;
+        margin: 0.5rem 0;
+    }
+
+    /* HOME */
+    #home {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .home_container {
+        flex-direction: column;
+        text-align: center;
+        display: flex;
+    }
+
+    .home_container img {
+        width: 70%;
+    }
+
+    #home hr {
+        width: 100%;
+        height: 2px;
+    }
+
+    #home h1 {
+        margin-bottom: 2rem;
+        font-size: 4rem;
+    }
+
+    #home h2 {
+        margin-top: 2rem;
+        font-size: 3rem;
+    }
+
+    #home .text {
+        text-align: left;
+        line-height: 1;
+    }
+
+    #home .text h3 span {
+        font-size: 3.5rem;
+    }
+
+    #home .text h3 {
+        font-size: 3rem;
+    }
+
+    #home button {
+        width: 30%;
+        font-size: 3rem;
+        display: block;
+        float: left;
+    }
+
+    /* OVERVIEW */
+    #overview {
+        margin-inline: 0.5rem;
+        text-align: center;
+    }
+
+    #overview h1 {
+        font-size: 5rem;
+    }
+
+    #overview h2 {
+        font-size: 2.5rem;
+        line-height: 1.4;
+    }
+
+    /* PROCESS */
+    .process_container {
+        flex-direction: column;
+        margin-inline: 1rem;
+    }
+
+    #process .process_container img {
+        /* width: 10rem; */
+        max-width: 30rem;
+    }
+
+    #process h1 {
+        font-size: 5rem;
+    }
+
+    #process .process_container h2 {
+        max-width: 100%;
+        font-size: 2.5rem;
+    }
+
+    /* CHALLENGES */
+    .challenge_container {
+        flex-direction: column;
+        margin-inline: 1rem;
+    }
+
+    /* .challenge_pic {
+        width: 20rem;
+        height: auto;
+        max-width: 20rem;
+    } */
+
+    #challenges .challenge_text h1 {
+        font-size: 5rem;
+        line-height: 1.4;
+    }
+
+    #challenges .challenge_text h2 {
+        font-size: 2.5rem;
+        line-height: 1.4;
+    }
+
+
+    /* FOOTER */
+    
+    .footer_container {
+        flex-direction: row;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .footer_container img {
+        width: 5rem;
+    }
+
+    .footer_container .text {
+        font-size: 1rem;
+    }
+
+    hr {
+        width: 100%;
+    }
+}
